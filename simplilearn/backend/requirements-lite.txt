@@ -5,4 +5,4 @@ python-dotenv
 pypdf
 python-docx
 python-pptx
-youtube-transcript-api
+
